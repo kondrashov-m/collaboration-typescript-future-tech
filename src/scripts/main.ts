@@ -1,4 +1,4 @@
-import Header from "./Header.js";
+import Header from "./header";
 import TabsCollection from "./Tabs";
 import VideoPlayerCollection from "./Videos";
 import ExpandableContentCollection from "./ExpandableContent";
